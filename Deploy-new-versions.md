@@ -5,6 +5,7 @@ The following steps are executed when a release branch is deployed to a new addo
 1. Open the `README.md` file
     * Update `yyyy.mm.dd` with the release date
     * Update the documentation if necessary
+1. Make sure all `.toc` files have their `## Interface:` number updated, by logging in the current versions and running `/dump MultiTargets.__.environment:getTocVersion()`
 1. Push the changes
 1. Open the game and check if no LUA errors are thrown
 1. Merge the [release PR](https://github.com/adrianostanley/multi-targets/wiki/Opening-a-release-branch) into `main`
