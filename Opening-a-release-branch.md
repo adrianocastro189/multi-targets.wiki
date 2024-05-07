@@ -5,7 +5,7 @@ These are the steps to start a new release branch once a group of stories are re
 1. Determine what's the next version number according to [Semantic Versioning 2.0.0](https://semver.org/)
 1. Create a new branch with `release-` + the version number, for example: `release-v1.1.0`
 1. Edit the version number in the following files
-    * [ ] `Memory.toc`
+    * [ ] For each version of `Memory.toc`
       * [ ] `Title`
       * [ ] `Version`
     * [ ] `README.md`
