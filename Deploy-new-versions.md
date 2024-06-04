@@ -30,5 +30,9 @@ The following steps are executed when a release branch is deployed to a new addo
     * Click on **Upload file**
 1. Click on the [**⚙️ Manage Project**] button and the on the **Description** tab
     * Paste the full `README.md` content into the description field
+    * **IMPORTANT:** Add the line before the "Support this project" section
+    ```
+    ![YouTube video](https://www.youtube.com/watch?v=RI3qlqTT5fo)
+    ```
     * Save it
 1. Upload any new screenshots if there are new highlight features
