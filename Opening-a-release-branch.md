@@ -8,7 +8,7 @@ These are the steps to start a new release branch once a group of stories are re
     * [x] ~For each version of Memory.toc~
       * [x] ~Title~
       * [x] ~Version~
-    * [ ] Run the **update-addon-version** job with DevWowps
+    * [ ] Run the **update-addon-version** job with **DevWowps**
     * [ ] `README.md`
       * [ ] Create a new version line with `### yyyy.mm.dd - version x.y.z`, replacing `x.y.z` with the version number
     * [ ] Update the Stormwind Library version in the metatable name where it's instantiated
